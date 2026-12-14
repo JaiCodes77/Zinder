@@ -1,0 +1,30 @@
+# Local environment. Examples stay tracked.
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local SQLite databases (created on service startup)
+*.db
+*.sqlite
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/
